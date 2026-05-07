@@ -1,0 +1,215 @@
+.dashboard{
+  min-height: 100vh;
+  background: #0f172a;
+  padding: 40px;
+  color: white;
+}
+
+/* Hero */
+
+.hero{
+  background: linear-gradient(to right,#4f46e5,#7c3aed);
+  border-radius: 25px;
+  padding: 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.hero h1{
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.hero p{
+  color: #ddd;
+  max-width: 650px;
+  line-height: 30px;
+}
+
+.hero button{
+  padding: 16px 30px;
+  border: none;
+  border-radius: 14px;
+  background: white;
+  color: #4f46e5;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Stats */
+
+.stats-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.stat-card{
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: 0.3s;
+}
+
+.stat-card:hover{
+  transform: translateY(-5px);
+}
+
+.icon{
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+}
+
+.purple{
+  background: #7c3aed;
+}
+
+.blue{
+  background: #2563eb;
+}
+
+.green{
+  background: #16a34a;
+}
+
+.orange{
+  background: #ea580c;
+}
+
+.stat-card h3{
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.stat-card p{
+  font-size: 35px;
+  font-weight: bold;
+}
+
+/* Activity */
+
+.activity-section{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.activity-box,
+.progress-box{
+  background: #1e293b;
+  border-radius: 22px;
+  padding: 30px;
+}
+
+.activity-box h2,
+.progress-box h2{
+  margin-bottom: 25px;
+}
+
+.activity{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.circle{
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+
+.green-bg{
+  background: #22c55e;
+}
+
+.blue-bg{
+  background: #3b82f6;
+}
+
+.purple-bg{
+  background: #a855f7;
+}
+
+.activity span{
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* Progress */
+
+.progress-item{
+  margin-bottom: 25px;
+}
+
+.progress-title{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.progress-bar{
+  width: 100%;
+  height: 12px;
+  background: #334155;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill{
+  height: 100%;
+  border-radius: 10px;
+}
+
+.fill1{
+  width: 90%;
+  background: #8b5cf6;
+}
+
+.fill2{
+  width: 75%;
+  background: #3b82f6;
+}
+
+.fill3{
+  width: 60%;
+  background: #22c55e;
+}
+
+@media(max-width:900px){
+
+  .hero{
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .activity-section{
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .dashboard{
+    padding: 20px;
+  }
+
+  .hero h1{
+    font-size: 32px;
+  }
+
+}
